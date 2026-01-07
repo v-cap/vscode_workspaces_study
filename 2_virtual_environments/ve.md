@@ -12,8 +12,8 @@ To create a new virtual environment for a workspace
 <!--     - Windows (PowerShell): .venv\Scripts\Activate.ps1
 Tip: If activation fails in PowerShell, run `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned` and restart. -->
 
-[!NOTE]
-After activation, your prompt shows `(.venv)` and python/pip commands use the virtual environment.
+> [!NOTE]
+> After activation, your prompt shows `(.venv)` and python/pip commands use the virtual environment.
 <!-- 
 5. Install dependencies: pip install -r requirements.txt
 6. Configure the editor to use the virtual environment’s interpreter.
